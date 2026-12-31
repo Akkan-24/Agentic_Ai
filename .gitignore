@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+chroma_db
+Langgraph_Complete_Course_OCR.pdf
+
